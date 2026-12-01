@@ -15,7 +15,7 @@ Cada versión incluye:
 - el número de versión y la fecha,
 - la huella SHA-256 del archivo, para comprobar que la descarga está íntegra.
 
-> Todavía no hay ninguna versión publicada.
+> Versión actual: **[1.0.0](https://github.com/angelmlc24/elite-runners-apk/releases/tag/v1.0.0)** (30/11/2026).
 
 ## Instalación en Android
 
